@@ -19,6 +19,6 @@ Product Candidate focused on Growth, Monetization and AI-native Product Building
 - AI Agent / 自动化工作流的搭建与落地实践
 
 ## Contact
-- Email: hanyiming.1022@bytedance.com
-- Portfolio: https://你的用户名.github.io
-- Resume: 稍后补充 PDF 链接
+- Email: han-1022@qq.com
+- Portfolio: https://janicehan1022-maker.github.io
+- Resume: 稍后补充
